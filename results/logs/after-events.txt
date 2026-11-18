@@ -1,0 +1,460 @@
+NAMESPACE     LAST SEEN   TYPE      REASON                  OBJECT                                                           MESSAGE
+demo          50m         Normal    Scheduled               pod/alert-receiver-7f8f59564d-lj57d                              Successfully assigned demo/alert-receiver-7f8f59564d-lj57d to k3d-slo-gate-agent-0
+monitoring    56m         Normal    Scheduled               pod/kube-prometheus-stack-admission-patch-rhwtd                  Successfully assigned monitoring/kube-prometheus-stack-admission-patch-rhwtd to k3d-slo-gate-server-0
+demo          15m         Normal    Scheduled               pod/checkout-api-65868fcb45-2n942                                Successfully assigned demo/checkout-api-65868fcb45-2n942 to k3d-slo-gate-agent-0
+demo          7m18s       Normal    Scheduled               pod/checkout-api-65868fcb45-cj7j9                                Successfully assigned demo/checkout-api-65868fcb45-cj7j9 to k3d-slo-gate-agent-0
+gitea         51m         Normal    Scheduled               pod/gitea-valkey-cluster-2                                       Successfully assigned gitea/gitea-valkey-cluster-2 to k3d-slo-gate-agent-0
+argocd        54m         Normal    Scheduled               pod/argocd-applicationset-controller-64cc8fd4fd-nm98k            Successfully assigned argocd/argocd-applicationset-controller-64cc8fd4fd-nm98k to k3d-slo-gate-server-0
+demo          30m         Normal    Scheduled               pod/checkout-api-65868fcb45-hkqdh                                Successfully assigned demo/checkout-api-65868fcb45-hkqdh to k3d-slo-gate-agent-0
+gitea         51m         Normal    Scheduled               pod/gitea-valkey-cluster-1                                       Successfully assigned gitea/gitea-valkey-cluster-1 to k3d-slo-gate-server-0
+demo          36m         Normal    Scheduled               pod/checkout-api-65868fcb45-zdcfm                                Successfully assigned demo/checkout-api-65868fcb45-zdcfm to k3d-slo-gate-server-0
+gitea         51m         Normal    Scheduled               pod/gitea-valkey-cluster-0                                       Successfully assigned gitea/gitea-valkey-cluster-0 to k3d-slo-gate-server-0
+demo          44m         Normal    Scheduled               pod/checkout-api-65868fcb45-zr7jm                                Successfully assigned demo/checkout-api-65868fcb45-zr7jm to k3d-slo-gate-agent-0
+argocd        54m         Normal    Scheduled               pod/argocd-redis-54f49595c8-j56cq                                Successfully assigned argocd/argocd-redis-54f49595c8-j56cq to k3d-slo-gate-server-0
+demo          15m         Normal    Scheduled               pod/error-budget-gate-5xf4x                                      Successfully assigned demo/error-budget-gate-5xf4x to k3d-slo-gate-agent-0
+demo          16s         Normal    Scheduled               pod/checkout-api-85476b5b79-cdfct                                Successfully assigned demo/checkout-api-85476b5b79-cdfct to k3d-slo-gate-server-0
+demo          47m         Normal    Scheduled               pod/checkout-api-cdcff468-pgwmb                                  Successfully assigned demo/checkout-api-cdcff468-pgwmb to k3d-slo-gate-server-0
+demo          31m         Normal    Scheduled               pod/checkout-api-cdcff468-q22lv                                  Successfully assigned demo/checkout-api-cdcff468-q22lv to k3d-slo-gate-agent-0
+gitea         51m         Normal    Scheduled               pod/gitea-66cdf94fc7-lfxxx                                       Successfully assigned gitea/gitea-66cdf94fc7-lfxxx to k3d-slo-gate-agent-0
+argocd        54m         Normal    Scheduled               pod/argocd-redis-secret-init-rtgrf                               Successfully assigned argocd/argocd-redis-secret-init-rtgrf to k3d-slo-gate-server-0
+demo          16m         Normal    Scheduled               pod/checkout-api-cdcff468-xndqj                                  Successfully assigned demo/checkout-api-cdcff468-xndqj to k3d-slo-gate-server-0
+demo          9m27s       Normal    Scheduled               pod/checkout-api-cdcff468-xslgz                                  Successfully assigned demo/checkout-api-cdcff468-xslgz to k3d-slo-gate-agent-0
+monitoring    10m         Normal    Scheduled               pod/alertmanager-kube-prometheus-stack-alertmanager-0            Successfully assigned monitoring/alertmanager-kube-prometheus-stack-alertmanager-0 to k3d-slo-gate-agent-0
+monitoring    56m         Normal    Scheduled               pod/kube-prometheus-stack-admission-create-xt5xq                 Successfully assigned monitoring/kube-prometheus-stack-admission-create-xt5xq to k3d-slo-gate-server-0
+argocd        51m         Normal    Scheduled               pod/argocd-redis-secret-init-xdq5w                               Successfully assigned argocd/argocd-redis-secret-init-xdq5w to k3d-slo-gate-server-0
+demo          6m3s        Normal    Scheduled               pod/error-budget-gate-lvb9n                                      Successfully assigned demo/error-budget-gate-lvb9n to k3d-slo-gate-server-0
+demo          36m         Normal    Scheduled               pod/error-budget-gate-hsdl7                                      Successfully assigned demo/error-budget-gate-hsdl7 to k3d-slo-gate-server-0
+demo          9m35s       Normal    Scheduled               pod/error-budget-gate-hfwqg                                      Successfully assigned demo/error-budget-gate-hfwqg to k3d-slo-gate-server-0
+demo          17m         Normal    Scheduled               pod/error-budget-gate-2b76v                                      Successfully assigned demo/error-budget-gate-2b76v to k3d-slo-gate-server-0
+demo          44m         Normal    Scheduled               pod/error-budget-gate-dwq7q                                      Successfully assigned demo/error-budget-gate-dwq7q to k3d-slo-gate-server-0
+demo          29m         Normal    Scheduled               pod/checkout-api-5d587c8886-ssvh9                                Successfully assigned demo/checkout-api-5d587c8886-ssvh9 to k3d-slo-gate-server-0
+demo          29m         Normal    Scheduled               pod/error-budget-gate-bjnz2                                      Successfully assigned demo/error-budget-gate-bjnz2 to k3d-slo-gate-agent-0
+monitoring    56m         Normal    Scheduled               pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Successfully assigned monitoring/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx to k3d-slo-gate-server-0
+argocd        54m         Normal    Scheduled               pod/argocd-repo-server-6b99674b59-mnkz7                          Successfully assigned argocd/argocd-repo-server-6b99674b59-mnkz7 to k3d-slo-gate-agent-0
+demo          30m         Normal    Scheduled               pod/error-budget-gate-9592w                                      Successfully assigned demo/error-budget-gate-9592w to k3d-slo-gate-agent-0
+demo          37m         Normal    Scheduled               pod/error-budget-gate-59l8g                                      Successfully assigned demo/error-budget-gate-59l8g to k3d-slo-gate-server-0
+demo          14m         Normal    Scheduled               pod/error-budget-gate-8l4lf                                      Successfully assigned demo/error-budget-gate-8l4lf to k3d-slo-gate-server-0
+argocd        54m         Normal    Scheduled               pod/argocd-application-controller-0                              Successfully assigned argocd/argocd-application-controller-0 to k3d-slo-gate-server-0
+demo          7m26s       Normal    Scheduled               pod/error-budget-gate-rmpjf                                      Successfully assigned demo/error-budget-gate-rmpjf to k3d-slo-gate-server-0
+demo          31m         Normal    Scheduled               pod/error-budget-gate-r67cr                                      Successfully assigned demo/error-budget-gate-r67cr to k3d-slo-gate-agent-0
+demo          43m         Normal    Scheduled               pod/error-budget-gate-rw5gh                                      Successfully assigned demo/error-budget-gate-rw5gh to k3d-slo-gate-server-0
+monitoring    19m         Normal    Scheduled               pod/prometheus-kube-prometheus-stack-prometheus-0                Successfully assigned monitoring/prometheus-kube-prometheus-stack-prometheus-0 to k3d-slo-gate-agent-0
+monitoring    10m         Normal    Scheduled               pod/prometheus-kube-prometheus-stack-prometheus-0                Successfully assigned monitoring/prometheus-kube-prometheus-stack-prometheus-0 to k3d-slo-gate-agent-0
+argocd        54m         Normal    Scheduled               pod/argocd-server-8bd87cb9d-9sd4m                                Successfully assigned argocd/argocd-server-8bd87cb9d-9sd4m to k3d-slo-gate-server-0
+demo          25s         Normal    Scheduled               pod/error-budget-gate-xgsws                                      Successfully assigned demo/error-budget-gate-xgsws to k3d-slo-gate-agent-0
+demo          47m         Normal    Scheduled               pod/error-budget-gate-wv649                                      Successfully assigned demo/error-budget-gate-wv649 to k3d-slo-gate-agent-0
+demo          29m         Normal    Scheduled               pod/error-budget-gate-ts5qt                                      Successfully assigned demo/error-budget-gate-ts5qt to k3d-slo-gate-server-0
+monitoring    60m         Normal    Started                 pod/kube-prometheus-stack-grafana-79b47fd8d6-d767f               Started container grafana
+monitoring    58m         Warning   BackOff                 pod/kube-prometheus-stack-grafana-79b47fd8d6-d767f               Back-off restarting failed container grafana in pod kube-prometheus-stack-grafana-79b47fd8d6-d767f_monitoring(3f37c234-4085-4544-8a5c-19c629d2dc6a)
+monitoring    57m         Normal    Created                 pod/kube-prometheus-stack-grafana-79b47fd8d6-d767f               Created container: grafana
+monitoring    57m         Normal    Pulled                  pod/kube-prometheus-stack-grafana-79b47fd8d6-d767f               Container image "docker.io/grafana/grafana:13.3.1-distroless" already present on machine
+monitoring    56m         Normal    SuccessfulCreate        job/kube-prometheus-stack-admission-create                       Created pod: kube-prometheus-stack-admission-create-xt5xq
+monitoring    56m         Normal    Started                 pod/kube-prometheus-stack-admission-create-xt5xq                 Started container create
+monitoring    56m         Normal    Created                 pod/kube-prometheus-stack-admission-create-xt5xq                 Created container: create
+monitoring    56m         Normal    Pulled                  pod/kube-prometheus-stack-admission-create-xt5xq                 Container image "ghcr.io/jkroepke/kube-webhook-certgen:1.11.1" already present on machine
+monitoring    56m         Normal    ScalingReplicaSet       deployment/kube-prometheus-stack-grafana                         Scaled up replica set kube-prometheus-stack-grafana-6f95b58bf9 from 0 to 1
+monitoring    56m         Normal    SuccessfulCreate        replicaset/kube-prometheus-stack-grafana-6f95b58bf9              Created pod: kube-prometheus-stack-grafana-6f95b58bf9-6fwgx
+monitoring    56m         Normal    Pulled                  pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Container image "quay.io/kiwigrid/k8s-sidecar:2.14.3" already present on machine
+monitoring    56m         Normal    Completed               job/kube-prometheus-stack-admission-create                       Job completed
+monitoring    56m         Normal    SuccessfulCreate        job/kube-prometheus-stack-admission-patch                        Created pod: kube-prometheus-stack-admission-patch-rhwtd
+monitoring    56m         Normal    Created                 pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Created container: grafana-sc-dashboard
+monitoring    56m         Normal    Started                 pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Started container grafana-sc-datasources
+monitoring    56m         Normal    Pulled                  pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Container image "docker.io/grafana/grafana:13.3.1-distroless" already present on machine
+monitoring    56m         Normal    Created                 pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Created container: grafana
+monitoring    56m         Normal    Started                 pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Started container grafana
+monitoring    56m         Normal    Created                 pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Created container: grafana-sc-datasources
+monitoring    56m         Normal    Pulled                  pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Container image "quay.io/kiwigrid/k8s-sidecar:2.14.3" already present on machine
+monitoring    56m         Normal    Started                 pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Started container grafana-sc-dashboard
+monitoring    56m         Normal    Pulled                  pod/kube-prometheus-stack-admission-patch-rhwtd                  Container image "ghcr.io/jkroepke/kube-webhook-certgen:1.11.1" already present on machine
+monitoring    56m         Normal    Created                 pod/kube-prometheus-stack-admission-patch-rhwtd                  Created container: patch
+monitoring    56m         Normal    Started                 pod/kube-prometheus-stack-admission-patch-rhwtd                  Started container patch
+monitoring    56m         Normal    Completed               job/kube-prometheus-stack-admission-patch                        Job completed
+monitoring    56m         Warning   Unhealthy               pod/kube-prometheus-stack-grafana-6f95b58bf9-6fwgx               Readiness probe failed: Get "http://10.42.1.13:3000/api/health": dial tcp 10.42.1.13:3000: connect: connection refused
+monitoring    56m         Normal    SuccessfulDelete        replicaset/kube-prometheus-stack-grafana-79b47fd8d6              Deleted pod: kube-prometheus-stack-grafana-79b47fd8d6-d767f
+monitoring    56m         Normal    ScalingReplicaSet       deployment/kube-prometheus-stack-grafana                         Scaled down replica set kube-prometheus-stack-grafana-79b47fd8d6 from 1 to 0
+argocd        54m         Normal    SuccessfulCreate        job/argocd-redis-secret-init                                     Created pod: argocd-redis-secret-init-rtgrf
+argocd        54m         Normal    Pulling                 pod/argocd-redis-secret-init-rtgrf                               Pulling image "quay.io/argoproj/argocd:v3.6.1"
+argocd        54m         Normal    Started                 pod/argocd-redis-secret-init-rtgrf                               Started container secret-init
+argocd        54m         Normal    Created                 pod/argocd-redis-secret-init-rtgrf                               Created container: secret-init
+argocd        54m         Normal    Pulled                  pod/argocd-redis-secret-init-rtgrf                               Successfully pulled image "quay.io/argoproj/argocd:v3.6.1" in 12.639s (12.639s including waiting). Image size: 228767093 bytes.
+argocd        54m         Normal    ScalingReplicaSet       deployment/argocd-redis                                          Scaled up replica set argocd-redis-54f49595c8 from 0 to 1
+argocd        54m         Normal    SuccessfulCreate        replicaset/argocd-repo-server-6b99674b59                         Created pod: argocd-repo-server-6b99674b59-mnkz7
+argocd        54m         Normal    SuccessfulCreate        statefulset/argocd-application-controller                        create Pod argocd-application-controller-0 in StatefulSet argocd-application-controller successful
+argocd        54m         Normal    SuccessfulCreate        replicaset/argocd-applicationset-controller-64cc8fd4fd           Created pod: argocd-applicationset-controller-64cc8fd4fd-nm98k
+argocd        54m         Normal    ScalingReplicaSet       deployment/argocd-applicationset-controller                      Scaled up replica set argocd-applicationset-controller-64cc8fd4fd from 0 to 1
+argocd        54m         Normal    ScalingReplicaSet       deployment/argocd-server                                         Scaled up replica set argocd-server-8bd87cb9d from 0 to 1
+argocd        54m         Normal    SuccessfulCreate        replicaset/argocd-redis-54f49595c8                               Created pod: argocd-redis-54f49595c8-j56cq
+argocd        54m         Normal    SuccessfulCreate        replicaset/argocd-server-8bd87cb9d                               Created pod: argocd-server-8bd87cb9d-9sd4m
+argocd        54m         Normal    ScalingReplicaSet       deployment/argocd-repo-server                                    Scaled up replica set argocd-repo-server-6b99674b59 from 0 to 1
+argocd        54m         Normal    Completed               job/argocd-redis-secret-init                                     Job completed
+argocd        54m         Normal    Pulling                 pod/argocd-redis-54f49595c8-j56cq                                Pulling image "ecr-public.aws.com/docker/library/redis:8.6.4-alpine"
+argocd        54m         Normal    Created                 pod/argocd-applicationset-controller-64cc8fd4fd-nm98k            Created container: applicationset-controller
+argocd        54m         Normal    Pulled                  pod/argocd-application-controller-0                              Container image "quay.io/argoproj/argocd:v3.6.1" already present on machine
+argocd        54m         Normal    Created                 pod/argocd-application-controller-0                              Created container: application-controller
+argocd        54m         Normal    Started                 pod/argocd-application-controller-0                              Started container application-controller
+argocd        54m         Normal    Pulled                  pod/argocd-applicationset-controller-64cc8fd4fd-nm98k            Container image "quay.io/argoproj/argocd:v3.6.1" already present on machine
+argocd        54m         Normal    Started                 pod/argocd-applicationset-controller-64cc8fd4fd-nm98k            Started container applicationset-controller
+argocd        54m         Normal    Pulled                  pod/argocd-server-8bd87cb9d-9sd4m                                Container image "quay.io/argoproj/argocd:v3.6.1" already present on machine
+argocd        54m         Normal    Created                 pod/argocd-server-8bd87cb9d-9sd4m                                Created container: server
+argocd        54m         Normal    Started                 pod/argocd-server-8bd87cb9d-9sd4m                                Started container server
+argocd        54m         Normal    Pulling                 pod/argocd-repo-server-6b99674b59-mnkz7                          Pulling image "quay.io/argoproj/argocd:v3.6.1"
+argocd        53m         Normal    Pulled                  pod/argocd-redis-54f49595c8-j56cq                                Successfully pulled image "ecr-public.aws.com/docker/library/redis:8.6.4-alpine" in 8.978s (8.978s including waiting). Image size: 34498212 bytes.
+argocd        53m         Normal    Started                 pod/argocd-redis-54f49595c8-j56cq                                Started container redis
+argocd        53m         Normal    Created                 pod/argocd-redis-54f49595c8-j56cq                                Created container: redis
+argocd        53m         Normal    Started                 pod/argocd-repo-server-6b99674b59-mnkz7                          Started container copyutil
+argocd        53m         Normal    Pulled                  pod/argocd-repo-server-6b99674b59-mnkz7                          Successfully pulled image "quay.io/argoproj/argocd:v3.6.1" in 12.901s (12.901s including waiting). Image size: 228767093 bytes.
+argocd        53m         Normal    Pulled                  pod/argocd-repo-server-6b99674b59-mnkz7                          Container image "quay.io/argoproj/argocd:v3.6.1" already present on machine
+argocd        53m         Normal    Created                 pod/argocd-repo-server-6b99674b59-mnkz7                          Created container: copyutil
+argocd        53m         Normal    Created                 pod/argocd-repo-server-6b99674b59-mnkz7                          Created container: repo-server
+argocd        53m         Normal    Started                 pod/argocd-repo-server-6b99674b59-mnkz7                          Started container repo-server
+argocd        51m         Normal    Pulled                  pod/argocd-redis-secret-init-xdq5w                               Container image "quay.io/argoproj/argocd:v3.6.1" already present on machine
+argocd        51m         Normal    SuccessfulCreate        job/argocd-redis-secret-init                                     Created pod: argocd-redis-secret-init-xdq5w
+argocd        51m         Normal    Created                 pod/argocd-redis-secret-init-xdq5w                               Created container: secret-init
+argocd        51m         Normal    Started                 pod/argocd-redis-secret-init-xdq5w                               Started container secret-init
+argocd        51m         Normal    Completed               job/argocd-redis-secret-init                                     Job completed
+gitea         51m         Normal    WaitForFirstConsumer    persistentvolumeclaim/gitea-shared-storage                       waiting for first consumer to be created before binding
+gitea         51m         Normal    SuccessfulCreate        statefulset/gitea-valkey-cluster                                 create Claim valkey-data-gitea-valkey-cluster-2 Pod gitea-valkey-cluster-2 in StatefulSet gitea-valkey-cluster success
+gitea         51m         Normal    ExternalProvisioning    persistentvolumeclaim/valkey-data-gitea-valkey-cluster-2         Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+gitea         51m         Normal    WaitForFirstConsumer    persistentvolumeclaim/valkey-data-gitea-valkey-cluster-2         waiting for first consumer to be created before binding
+gitea         51m         Normal    Provisioning            persistentvolumeclaim/gitea-shared-storage                       External provisioner is provisioning volume for claim "gitea/gitea-shared-storage"
+gitea         51m         Normal    Provisioning            persistentvolumeclaim/valkey-data-gitea-valkey-cluster-1         External provisioner is provisioning volume for claim "gitea/valkey-data-gitea-valkey-cluster-1"
+gitea         51m         Normal    ExternalProvisioning    persistentvolumeclaim/valkey-data-gitea-valkey-cluster-1         Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+gitea         51m         Normal    WaitForFirstConsumer    persistentvolumeclaim/valkey-data-gitea-valkey-cluster-1         waiting for first consumer to be created before binding
+gitea         51m         Normal    ExternalProvisioning    persistentvolumeclaim/gitea-shared-storage                       Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+gitea         51m         Normal    Provisioning            persistentvolumeclaim/valkey-data-gitea-valkey-cluster-0         External provisioner is provisioning volume for claim "gitea/valkey-data-gitea-valkey-cluster-0"
+gitea         51m         Normal    ExternalProvisioning    persistentvolumeclaim/valkey-data-gitea-valkey-cluster-0         Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+gitea         51m         Normal    WaitForFirstConsumer    persistentvolumeclaim/valkey-data-gitea-valkey-cluster-0         waiting for first consumer to be created before binding
+gitea         51m         Normal    ScalingReplicaSet       deployment/gitea                                                 Scaled up replica set gitea-66cdf94fc7 from 0 to 1
+gitea         51m         Normal    SuccessfulCreate        replicaset/gitea-66cdf94fc7                                      Created pod: gitea-66cdf94fc7-lfxxx
+gitea         51m         Normal    NoPods                  poddisruptionbudget/gitea-valkey-cluster                         No matching pods found
+gitea         51m         Normal    Provisioning            persistentvolumeclaim/valkey-data-gitea-valkey-cluster-2         External provisioner is provisioning volume for claim "gitea/valkey-data-gitea-valkey-cluster-2"
+gitea         51m         Normal    SuccessfulCreate        statefulset/gitea-valkey-cluster                                 create Claim valkey-data-gitea-valkey-cluster-0 Pod gitea-valkey-cluster-0 in StatefulSet gitea-valkey-cluster success
+gitea         51m         Normal    SuccessfulCreate        statefulset/gitea-valkey-cluster                                 create Pod gitea-valkey-cluster-0 in StatefulSet gitea-valkey-cluster successful
+gitea         51m         Normal    SuccessfulCreate        statefulset/gitea-valkey-cluster                                 create Claim valkey-data-gitea-valkey-cluster-1 Pod gitea-valkey-cluster-1 in StatefulSet gitea-valkey-cluster success
+gitea         51m         Normal    SuccessfulCreate        statefulset/gitea-valkey-cluster                                 create Pod gitea-valkey-cluster-2 in StatefulSet gitea-valkey-cluster successful
+gitea         51m         Normal    SuccessfulCreate        statefulset/gitea-valkey-cluster                                 create Pod gitea-valkey-cluster-1 in StatefulSet gitea-valkey-cluster successful
+kube-system   51m         Normal    Pulling                 pod/helper-pod-create-pvc-f8ce9463-37e8-4a6b-a741-a44d7d594be1   Pulling image "rancher/mirrored-library-busybox:1.36.1"
+kube-system   51m         Normal    Pulling                 pod/helper-pod-create-pvc-a5606278-0f4d-4210-89c7-fe183caf2701   Pulling image "rancher/mirrored-library-busybox:1.36.1"
+kube-system   51m         Normal    Pulling                 pod/helper-pod-create-pvc-67f80832-beee-4280-8986-803739c0e5dc   Pulling image "rancher/mirrored-library-busybox:1.36.1"
+kube-system   51m         Normal    Pulling                 pod/helper-pod-create-pvc-f64af18c-0ba7-4874-b648-b9b9dd23fb81   Pulling image "rancher/mirrored-library-busybox:1.36.1"
+kube-system   51m         Normal    Created                 pod/helper-pod-create-pvc-f8ce9463-37e8-4a6b-a741-a44d7d594be1   Created container: helper-pod
+kube-system   51m         Normal    Pulled                  pod/helper-pod-create-pvc-67f80832-beee-4280-8986-803739c0e5dc   Successfully pulled image "rancher/mirrored-library-busybox:1.36.1" in 3.902s (3.902s including waiting). Image size: 2147340 bytes.
+kube-system   51m         Normal    Started                 pod/helper-pod-create-pvc-f8ce9463-37e8-4a6b-a741-a44d7d594be1   Started container helper-pod
+kube-system   51m         Normal    Pulled                  pod/helper-pod-create-pvc-f64af18c-0ba7-4874-b648-b9b9dd23fb81   Successfully pulled image "rancher/mirrored-library-busybox:1.36.1" in 4.666s (4.666s including waiting). Image size: 2147340 bytes.
+kube-system   51m         Normal    Pulled                  pod/helper-pod-create-pvc-f8ce9463-37e8-4a6b-a741-a44d7d594be1   Successfully pulled image "rancher/mirrored-library-busybox:1.36.1" in 4.662s (4.662s including waiting). Image size: 2147340 bytes.
+kube-system   51m         Normal    Created                 pod/helper-pod-create-pvc-a5606278-0f4d-4210-89c7-fe183caf2701   Created container: helper-pod
+kube-system   51m         Normal    Started                 pod/helper-pod-create-pvc-f64af18c-0ba7-4874-b648-b9b9dd23fb81   Started container helper-pod
+kube-system   51m         Normal    Created                 pod/helper-pod-create-pvc-67f80832-beee-4280-8986-803739c0e5dc   Created container: helper-pod
+kube-system   51m         Normal    Pulled                  pod/helper-pod-create-pvc-a5606278-0f4d-4210-89c7-fe183caf2701   Successfully pulled image "rancher/mirrored-library-busybox:1.36.1" in 4.673s (4.673s including waiting). Image size: 2147340 bytes.
+kube-system   51m         Normal    Started                 pod/helper-pod-create-pvc-67f80832-beee-4280-8986-803739c0e5dc   Started container helper-pod
+kube-system   51m         Normal    Created                 pod/helper-pod-create-pvc-f64af18c-0ba7-4874-b648-b9b9dd23fb81   Created container: helper-pod
+kube-system   51m         Normal    Started                 pod/helper-pod-create-pvc-a5606278-0f4d-4210-89c7-fe183caf2701   Started container helper-pod
+gitea         51m         Normal    ProvisioningSucceeded   persistentvolumeclaim/gitea-shared-storage                       Successfully provisioned volume pvc-f64af18c-0ba7-4874-b648-b9b9dd23fb81
+gitea         51m         Normal    ProvisioningSucceeded   persistentvolumeclaim/valkey-data-gitea-valkey-cluster-0         Successfully provisioned volume pvc-f8ce9463-37e8-4a6b-a741-a44d7d594be1
+gitea         51m         Normal    ProvisioningSucceeded   persistentvolumeclaim/valkey-data-gitea-valkey-cluster-2         Successfully provisioned volume pvc-a5606278-0f4d-4210-89c7-fe183caf2701
+gitea         51m         Normal    Pulling                 pod/gitea-valkey-cluster-1                                       Pulling image "docker.io/bitnamilegacy/valkey-cluster:8.1.3-debian-12-r3"
+gitea         51m         Normal    Pulling                 pod/gitea-valkey-cluster-2                                       Pulling image "docker.io/bitnamilegacy/valkey-cluster:8.1.3-debian-12-r3"
+gitea         51m         Normal    ProvisioningSucceeded   persistentvolumeclaim/valkey-data-gitea-valkey-cluster-1         Successfully provisioned volume pvc-67f80832-beee-4280-8986-803739c0e5dc
+gitea         51m         Normal    Pulling                 pod/gitea-valkey-cluster-0                                       Pulling image "docker.io/bitnamilegacy/valkey-cluster:8.1.3-debian-12-r3"
+gitea         51m         Normal    Pulling                 pod/gitea-66cdf94fc7-lfxxx                                       Pulling image "docker.gitea.com/gitea:1.27.0-rootless"
+gitea         51m         Normal    Created                 pod/gitea-66cdf94fc7-lfxxx                                       Created container: init-directories
+gitea         51m         Normal    Pulled                  pod/gitea-66cdf94fc7-lfxxx                                       Successfully pulled image "docker.gitea.com/gitea:1.27.0-rootless" in 7.908s (7.908s including waiting). Image size: 68122753 bytes.
+gitea         51m         Normal    Created                 pod/gitea-valkey-cluster-0                                       Created container: gitea-valkey-cluster
+gitea         51m         Normal    Pulled                  pod/gitea-66cdf94fc7-lfxxx                                       Container image "docker.gitea.com/gitea:1.27.0-rootless" already present on machine
+gitea         51m         Normal    Started                 pod/gitea-66cdf94fc7-lfxxx                                       Started container init-directories
+gitea         51m         Normal    Started                 pod/gitea-valkey-cluster-0                                       Started container gitea-valkey-cluster
+gitea         51m         Normal    Pulled                  pod/gitea-valkey-cluster-0                                       Successfully pulled image "docker.io/bitnamilegacy/valkey-cluster:8.1.3-debian-12-r3" in 8.214s (8.214s including waiting). Image size: 51171217 bytes.
+gitea         51m         Normal    Created                 pod/gitea-66cdf94fc7-lfxxx                                       Created container: init-app-ini
+gitea         51m         Normal    Started                 pod/gitea-66cdf94fc7-lfxxx                                       Started container init-app-ini
+gitea         51m         Normal    Started                 pod/gitea-valkey-cluster-1                                       Started container gitea-valkey-cluster
+gitea         51m         Normal    Created                 pod/gitea-valkey-cluster-1                                       Created container: gitea-valkey-cluster
+gitea         51m         Normal    Pulled                  pod/gitea-valkey-cluster-1                                       Successfully pulled image "docker.io/bitnamilegacy/valkey-cluster:8.1.3-debian-12-r3" in 7.229s (7.229s including waiting). Image size: 51171217 bytes.
+gitea         50m         Normal    Started                 pod/gitea-66cdf94fc7-lfxxx                                       Started container configure-gitea
+gitea         50m         Normal    Pulled                  pod/gitea-valkey-cluster-2                                       Successfully pulled image "docker.io/bitnamilegacy/valkey-cluster:8.1.3-debian-12-r3" in 8.478s (8.478s including waiting). Image size: 51171217 bytes.
+gitea         50m         Normal    Started                 pod/gitea-valkey-cluster-2                                       Started container gitea-valkey-cluster
+gitea         50m         Normal    Pulled                  pod/gitea-66cdf94fc7-lfxxx                                       Container image "docker.gitea.com/gitea:1.27.0-rootless" already present on machine
+gitea         50m         Normal    Created                 pod/gitea-valkey-cluster-2                                       Created container: gitea-valkey-cluster
+gitea         50m         Normal    Created                 pod/gitea-66cdf94fc7-lfxxx                                       Created container: configure-gitea
+gitea         50m         Normal    Started                 pod/gitea-66cdf94fc7-lfxxx                                       Started container gitea
+gitea         50m         Normal    Pulled                  pod/gitea-66cdf94fc7-lfxxx                                       Container image "docker.gitea.com/gitea:1.27.0-rootless" already present on machine
+gitea         50m         Normal    Created                 pod/gitea-66cdf94fc7-lfxxx                                       Created container: gitea
+gitea         50m         Warning   Unhealthy               pod/gitea-valkey-cluster-2                                       Readiness probe failed: cluster_state:fail
+gitea         50m         Warning   Unhealthy               pod/gitea-valkey-cluster-1                                       Readiness probe failed: cluster_state:fail
+gitea         50m         Warning   Unhealthy               pod/gitea-valkey-cluster-0                                       Readiness probe failed: cluster_state:fail
+demo          50m         Normal    ScalingReplicaSet       deployment/alert-receiver                                        Scaled up replica set alert-receiver-7f8f59564d from 0 to 1
+demo          50m         Normal    SuccessfulCreate        replicaset/alert-receiver-7f8f59564d                             Created pod: alert-receiver-7f8f59564d-lj57d
+demo          50m         Normal    Started                 pod/alert-receiver-7f8f59564d-lj57d                              Started container receiver
+demo          50m         Normal    Created                 pod/alert-receiver-7f8f59564d-lj57d                              Created container: receiver
+demo          50m         Normal    Pulled                  pod/alert-receiver-7f8f59564d-lj57d                              Container image "slo-gate/alert-receiver:1.0.0" already present on machine
+argocd        48m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status:  -> OutOfSync
+argocd        48m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status:  -> Missing
+demo          47m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-wv649
+argocd        47m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (6a26883bdecbbea3576b2c9be4cd8897aba410e4)
+demo          47m         Normal    Pulled                  pod/error-budget-gate-wv649                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          47m         Normal    Started                 pod/error-budget-gate-wv649                                      Started container gate
+demo          47m         Normal    Created                 pod/error-budget-gate-wv649                                      Created container: gate
+demo          47m         Normal    Completed               job/error-budget-gate                                            Job completed
+demo          47m         Normal    Pulled                  pod/checkout-api-cdcff468-pgwmb                                  Container image "slo-gate/checkout-api:1.0.0" already present on machine
+demo          47m         Normal    Started                 pod/checkout-api-cdcff468-pgwmb                                  Started container checkout-api
+demo          47m         Normal    Created                 pod/checkout-api-cdcff468-pgwmb                                  Created container: checkout-api
+argocd        47m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+demo          47m         Normal    SuccessfulCreate        replicaset/checkout-api-cdcff468                                 Created pod: checkout-api-cdcff468-pgwmb
+argocd        47m         Normal    OperationCompleted      application/checkout-api                                         Sync operation to 6a26883bdecbbea3576b2c9be4cd8897aba410e4 succeeded
+argocd        47m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Missing -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+argocd        47m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+argocd        44m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+argocd        44m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (0ec61066e9dec21165ddb272e7127e884115b6d1)
+demo          44m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-dwq7q
+demo          44m         Normal    Pulled                  pod/error-budget-gate-dwq7q                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          44m         Normal    Created                 pod/error-budget-gate-dwq7q                                      Created container: gate
+demo          44m         Normal    Started                 pod/error-budget-gate-dwq7q                                      Started container gate
+demo          44m         Normal    Completed               job/error-budget-gate                                            Job completed
+demo          44m         Normal    SuccessfulCreate        replicaset/checkout-api-65868fcb45                               Created pod: checkout-api-65868fcb45-zr7jm
+argocd        44m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+argocd        44m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+argocd        44m         Normal    OperationCompleted      application/checkout-api                                         Sync operation to 0ec61066e9dec21165ddb272e7127e884115b6d1 succeeded
+argocd        43m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (d45e99d4fa19e1334c93cccf2d2fe95a72f841be)
+demo          43m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-rw5gh
+demo          43m         Normal    Pulled                  pod/error-budget-gate-rw5gh                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          43m         Normal    Created                 pod/error-budget-gate-rw5gh                                      Created container: gate
+demo          43m         Normal    Started                 pod/error-budget-gate-rw5gh                                      Started container gate
+argocd        43m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+demo          43m         Warning   BackoffLimitExceeded    job/error-budget-gate                                            Job has reached the specified backoff limit
+argocd        43m         Warning   OperationCompleted      application/checkout-api                                         Sync operation to d45e99d4fa19e1334c93cccf2d2fe95a72f841be failed: one or more synchronization tasks completed unsuccessfully
+demo          40m         Normal    Pulling                 pod/checkout-api-65868fcb45-zr7jm                                Pulling image "slo-gate/checkout-api:1.1.0"
+demo          40m         Warning   Failed                  pod/checkout-api-65868fcb45-zr7jm                                Error: ErrImagePull
+demo          40m         Warning   Failed                  pod/checkout-api-65868fcb45-zr7jm                                Failed to pull image "slo-gate/checkout-api:1.1.0": failed to pull and unpack image "docker.io/slo-gate/checkout-api:1.1.0": failed to resolve reference "docker.io/slo-gate/checkout-api:1.1.0": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+demo          39m         Warning   Failed                  pod/checkout-api-65868fcb45-zr7jm                                Error: ImagePullBackOff
+demo          38m         Normal    BackOff                 pod/checkout-api-65868fcb45-zr7jm                                Back-off pulling image "slo-gate/checkout-api:1.1.0"
+argocd        37m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (3bb8fe9317f3e304780f277bcc452cd459311b59)
+demo          37m         Normal    Created                 pod/error-budget-gate-59l8g                                      Created container: gate
+demo          37m         Normal    Pulled                  pod/error-budget-gate-59l8g                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          37m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-59l8g
+demo          37m         Normal    Started                 pod/error-budget-gate-59l8g                                      Started container gate
+demo          37m         Normal    Completed               job/error-budget-gate                                            Job completed
+argocd        37m         Normal    OperationCompleted      application/checkout-api                                         Sync operation to 3bb8fe9317f3e304780f277bcc452cd459311b59 succeeded
+demo          37m         Normal    SuccessfulDelete        replicaset/checkout-api-65868fcb45                               Deleted pod: checkout-api-65868fcb45-zr7jm
+argocd        37m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+argocd        37m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+argocd        36m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+argocd        36m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (4b94ccd84a7bbbf1925f0fc079b58051b221560e)
+demo          36m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-hsdl7
+demo          36m         Normal    Pulled                  pod/error-budget-gate-hsdl7                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          36m         Normal    Created                 pod/error-budget-gate-hsdl7                                      Created container: gate
+demo          36m         Normal    Started                 pod/error-budget-gate-hsdl7                                      Started container gate
+demo          36m         Normal    Completed               job/error-budget-gate                                            Job completed
+argocd        36m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+argocd        36m         Normal    OperationCompleted      application/checkout-api                                         Sync operation to 4b94ccd84a7bbbf1925f0fc079b58051b221560e succeeded
+demo          36m         Normal    SuccessfulCreate        replicaset/checkout-api-65868fcb45                               Created pod: checkout-api-65868fcb45-zdcfm
+argocd        36m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+demo          33m         Normal    Pulling                 pod/checkout-api-65868fcb45-zdcfm                                Pulling image "slo-gate/checkout-api:1.1.0"
+demo          33m         Warning   Failed                  pod/checkout-api-65868fcb45-zdcfm                                Failed to pull image "slo-gate/checkout-api:1.1.0": failed to pull and unpack image "docker.io/slo-gate/checkout-api:1.1.0": failed to resolve reference "docker.io/slo-gate/checkout-api:1.1.0": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+demo          33m         Warning   Failed                  pod/checkout-api-65868fcb45-zdcfm                                Error: ErrImagePull
+demo          32m         Warning   Failed                  pod/checkout-api-65868fcb45-zdcfm                                Error: ImagePullBackOff
+demo          32m         Normal    BackOff                 pod/checkout-api-65868fcb45-zdcfm                                Back-off pulling image "slo-gate/checkout-api:1.1.0"
+demo          31m         Normal    Pulled                  pod/checkout-api-65868fcb45-zdcfm                                Container image "slo-gate/checkout-api:1.1.0" already present on machine
+demo          31m         Normal    Created                 pod/checkout-api-65868fcb45-zdcfm                                Created container: checkout-api
+argocd        31m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+demo          31m         Normal    Killing                 pod/checkout-api-cdcff468-pgwmb                                  Stopping container checkout-api
+demo          31m         Normal    SuccessfulDelete        replicaset/checkout-api-cdcff468                                 Deleted pod: checkout-api-cdcff468-pgwmb
+demo          31m         Warning   Unhealthy               pod/checkout-api-cdcff468-pgwmb                                  Readiness probe failed: Get "http://10.42.1.25:8080/healthz": read tcp 10.42.1.1:51098->10.42.1.25:8080: read: connection reset by peer
+argocd        31m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (68a713900d033d2edfd6e39f70f0145bf1ff682a)
+demo          31m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-r67cr
+demo          31m         Normal    Started                 pod/error-budget-gate-r67cr                                      Started container gate
+demo          31m         Normal    Pulled                  pod/error-budget-gate-r67cr                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          31m         Normal    Created                 pod/error-budget-gate-r67cr                                      Created container: gate
+argocd        31m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+demo          31m         Normal    Completed               job/error-budget-gate                                            Job completed
+demo          31m         Normal    SuccessfulCreate        replicaset/checkout-api-cdcff468                                 Created pod: checkout-api-cdcff468-q22lv
+argocd        31m         Normal    OperationCompleted      application/checkout-api                                         Sync operation to 68a713900d033d2edfd6e39f70f0145bf1ff682a succeeded
+argocd        31m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+argocd        31m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+demo          31m         Normal    Pulled                  pod/checkout-api-cdcff468-q22lv                                  Container image "slo-gate/checkout-api:1.0.0" already present on machine
+demo          31m         Normal    Created                 pod/checkout-api-cdcff468-q22lv                                  Created container: checkout-api
+demo          31m         Normal    Started                 pod/checkout-api-cdcff468-q22lv                                  Started container checkout-api
+demo          31m         Normal    Killing                 pod/checkout-api-65868fcb45-zdcfm                                Stopping container checkout-api
+demo          31m         Normal    SuccessfulDelete        replicaset/checkout-api-65868fcb45                               Deleted pod: checkout-api-65868fcb45-zdcfm
+argocd        31m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+argocd        30m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+argocd        30m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (a7a2cb338c9be65abeb25cbdd1874dc79247149a)
+demo          30m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-9592w
+demo          30m         Normal    Started                 pod/error-budget-gate-9592w                                      Started container gate
+demo          30m         Normal    Created                 pod/error-budget-gate-9592w                                      Created container: gate
+demo          30m         Normal    Pulled                  pod/error-budget-gate-9592w                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          30m         Normal    Completed               job/error-budget-gate                                            Job completed
+argocd        30m         Normal    OperationCompleted      application/checkout-api                                         Sync operation to a7a2cb338c9be65abeb25cbdd1874dc79247149a succeeded
+argocd        30m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+argocd        30m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+demo          30m         Normal    SuccessfulCreate        replicaset/checkout-api-65868fcb45                               Created pod: checkout-api-65868fcb45-hkqdh
+demo          30m         Normal    Started                 pod/checkout-api-65868fcb45-hkqdh                                Started container checkout-api
+demo          30m         Normal    Created                 pod/checkout-api-65868fcb45-hkqdh                                Created container: checkout-api
+demo          30m         Normal    Pulled                  pod/checkout-api-65868fcb45-hkqdh                                Container image "slo-gate/checkout-api:1.1.0" already present on machine
+demo          30m         Normal    SuccessfulDelete        replicaset/checkout-api-cdcff468                                 Deleted pod: checkout-api-cdcff468-q22lv
+demo          30m         Normal    Killing                 pod/checkout-api-cdcff468-q22lv                                  Stopping container checkout-api
+argocd        30m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+argocd        30m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+argocd        29m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (905aef7f02923bcfc7dc262792723cd0deec62b2)
+demo          29m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-bjnz2
+demo          29m         Normal    Started                 pod/error-budget-gate-bjnz2                                      Started container gate
+demo          29m         Normal    Pulled                  pod/error-budget-gate-bjnz2                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          29m         Normal    Created                 pod/error-budget-gate-bjnz2                                      Created container: gate
+demo          29m         Normal    Completed               job/error-budget-gate                                            Job completed
+demo          29m         Normal    ScalingReplicaSet       deployment/checkout-api                                          Scaled up replica set checkout-api-5d587c8886 from 0 to 1
+argocd        29m         Normal    OperationCompleted      application/checkout-api                                         Sync operation to 905aef7f02923bcfc7dc262792723cd0deec62b2 succeeded
+argocd        29m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+demo          29m         Normal    SuccessfulCreate        replicaset/checkout-api-5d587c8886                               Created pod: checkout-api-5d587c8886-ssvh9
+argocd        29m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+demo          29m         Normal    Created                 pod/checkout-api-5d587c8886-ssvh9                                Created container: checkout-api
+demo          29m         Normal    Started                 pod/checkout-api-5d587c8886-ssvh9                                Started container checkout-api
+demo          29m         Normal    Pulled                  pod/checkout-api-5d587c8886-ssvh9                                Container image "slo-gate/checkout-api:1.2.0" already present on machine
+demo          29m         Normal    Killing                 pod/checkout-api-65868fcb45-hkqdh                                Stopping container checkout-api
+argocd        29m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+demo          29m         Normal    SuccessfulDelete        replicaset/checkout-api-65868fcb45                               Deleted pod: checkout-api-65868fcb45-hkqdh
+argocd        29m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+argocd        29m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (e247c0197e25bd8abfe4e08b515ad94a7bf160b8)
+demo          29m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-ts5qt
+demo          29m         Normal    Pulled                  pod/error-budget-gate-ts5qt                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          29m         Normal    Created                 pod/error-budget-gate-ts5qt                                      Created container: gate
+demo          29m         Normal    Started                 pod/error-budget-gate-ts5qt                                      Started container gate
+demo          29m         Warning   BackoffLimitExceeded    job/error-budget-gate                                            Job has reached the specified backoff limit
+argocd        29m         Warning   OperationCompleted      application/checkout-api                                         Sync operation to e247c0197e25bd8abfe4e08b515ad94a7bf160b8 failed: one or more synchronization tasks completed unsuccessfully
+monitoring    19m         Normal    Killing                 pod/prometheus-kube-prometheus-stack-prometheus-0                Stopping container config-reloader
+monitoring    19m         Normal    Killing                 pod/prometheus-kube-prometheus-stack-prometheus-0                Stopping container prometheus
+monitoring    19m         Normal    Created                 pod/prometheus-kube-prometheus-stack-prometheus-0                Created container: init-config-reloader
+monitoring    19m         Normal    Pulled                  pod/prometheus-kube-prometheus-stack-prometheus-0                Container image "quay.io/prometheus-operator/prometheus-config-reloader:v0.95.2" already present on machine
+monitoring    19m         Normal    Created                 pod/prometheus-kube-prometheus-stack-prometheus-0                Created container: prometheus
+monitoring    19m         Normal    Started                 pod/prometheus-kube-prometheus-stack-prometheus-0                Started container config-reloader
+monitoring    19m         Normal    Started                 pod/prometheus-kube-prometheus-stack-prometheus-0                Started container init-config-reloader
+monitoring    19m         Normal    Created                 pod/prometheus-kube-prometheus-stack-prometheus-0                Created container: config-reloader
+monitoring    19m         Normal    Pulled                  pod/prometheus-kube-prometheus-stack-prometheus-0                Container image "quay.io/prometheus-operator/prometheus-config-reloader:v0.95.2" already present on machine
+monitoring    19m         Normal    Pulled                  pod/prometheus-kube-prometheus-stack-prometheus-0                Container image "quay.io/prometheus/prometheus:v3.16.0-distroless" already present on machine
+monitoring    19m         Normal    Started                 pod/prometheus-kube-prometheus-stack-prometheus-0                Started container prometheus
+argocd        17m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (17e85d41d4d6f2168a3c0680faf84a790c706765)
+demo          17m         Normal    Created                 pod/error-budget-gate-2b76v                                      Created container: gate
+demo          17m         Normal    Started                 pod/error-budget-gate-2b76v                                      Started container gate
+demo          17m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-2b76v
+demo          17m         Normal    Pulled                  pod/error-budget-gate-2b76v                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          16m         Normal    Completed               job/error-budget-gate                                            Job completed
+demo          16m         Normal    Created                 pod/checkout-api-cdcff468-xndqj                                  Created container: checkout-api
+argocd        16m         Normal    OperationCompleted      application/checkout-api                                         Sync operation to 17e85d41d4d6f2168a3c0680faf84a790c706765 succeeded
+demo          16m         Normal    SuccessfulCreate        replicaset/checkout-api-cdcff468                                 Created pod: checkout-api-cdcff468-xndqj
+argocd        16m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+demo          16m         Normal    Started                 pod/checkout-api-cdcff468-xndqj                                  Started container checkout-api
+demo          16m         Normal    Pulled                  pod/checkout-api-cdcff468-xndqj                                  Container image "slo-gate/checkout-api:1.0.0" already present on machine
+argocd        16m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+demo          16m         Normal    Killing                 pod/checkout-api-5d587c8886-ssvh9                                Stopping container checkout-api
+demo          16m         Normal    SuccessfulDelete        replicaset/checkout-api-5d587c8886                               Deleted pod: checkout-api-5d587c8886-ssvh9
+argocd        16m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+demo          16m         Normal    ScalingReplicaSet       deployment/checkout-api                                          Scaled down replica set checkout-api-5d587c8886 from 1 to 0
+argocd        16m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+argocd        15m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (7274203b0ef7c6ade96516401e407269ec18b9bb)
+demo          15m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-5xf4x
+demo          15m         Normal    Started                 pod/error-budget-gate-5xf4x                                      Started container gate
+demo          15m         Normal    Created                 pod/error-budget-gate-5xf4x                                      Created container: gate
+demo          15m         Normal    Pulled                  pod/error-budget-gate-5xf4x                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          15m         Normal    Completed               job/error-budget-gate                                            Job completed
+argocd        15m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+argocd        15m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+demo          15m         Normal    Pulled                  pod/checkout-api-65868fcb45-2n942                                Container image "slo-gate/checkout-api:1.1.0" already present on machine
+demo          15m         Normal    Created                 pod/checkout-api-65868fcb45-2n942                                Created container: checkout-api
+argocd        15m         Normal    OperationCompleted      application/checkout-api                                         Sync operation to 7274203b0ef7c6ade96516401e407269ec18b9bb succeeded
+demo          15m         Normal    Started                 pod/checkout-api-65868fcb45-2n942                                Started container checkout-api
+demo          15m         Normal    SuccessfulCreate        replicaset/checkout-api-65868fcb45                               Created pod: checkout-api-65868fcb45-2n942
+argocd        15m         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+demo          15m         Normal    Killing                 pod/checkout-api-cdcff468-xndqj                                  Stopping container checkout-api
+demo          15m         Normal    SuccessfulDelete        replicaset/checkout-api-cdcff468                                 Deleted pod: checkout-api-cdcff468-xndqj
+argocd        14m         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+argocd        14m         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (1df6505753002200ad8ddca783c31f681e9f9429)
+demo          14m         Normal    Started                 pod/error-budget-gate-8l4lf                                      Started container gate
+demo          14m         Normal    Created                 pod/error-budget-gate-8l4lf                                      Created container: gate
+demo          14m         Normal    Pulled                  pod/error-budget-gate-8l4lf                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          14m         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-8l4lf
+demo          14m         Warning   BackoffLimitExceeded    job/error-budget-gate                                            Job has reached the specified backoff limit
+argocd        14m         Warning   OperationCompleted      application/checkout-api                                         Sync operation to 1df6505753002200ad8ddca783c31f681e9f9429 failed: one or more synchronization tasks completed unsuccessfully
+monitoring    10m         Normal    Killing                 pod/alertmanager-kube-prometheus-stack-alertmanager-0            Stopping container alertmanager
+monitoring    10m         Normal    Killing                 pod/alertmanager-kube-prometheus-stack-alertmanager-0            Stopping container config-reloader
+monitoring    10m         Normal    Killing                 pod/prometheus-kube-prometheus-stack-prometheus-0                Stopping container prometheus
+monitoring    10m         Normal    Killing                 pod/prometheus-kube-prometheus-stack-prometheus-0                Stopping container config-reloader
+monitoring    10m         Normal    SuccessfulCreate        statefulset/alertmanager-kube-prometheus-stack-alertmanager      create Pod alertmanager-kube-prometheus-stack-alertmanager-0 in StatefulSet alertmanager-kube-prometheus-stack-alertmanager successful
+monitoring    10m         Normal    SuccessfulCreate        statefulset/prometheus-kube-prometheus-stack-prometheus          create Pod prometheus-kube-prometheus-stack-prometheus-0 in StatefulSet prometheus-kube-prometheus-stack-prometheus successful
+monitoring    10m         Normal    Created                 pod/alertmanager-kube-prometheus-stack-alertmanager-0            Created container: init-config-reloader
+monitoring    10m         Normal    Started                 pod/prometheus-kube-prometheus-stack-prometheus-0                Started container init-config-reloader
+monitoring    10m         Normal    Started                 pod/prometheus-kube-prometheus-stack-prometheus-0                Started container config-reloader
+monitoring    10m         Normal    Created                 pod/prometheus-kube-prometheus-stack-prometheus-0                Created container: config-reloader
+monitoring    10m         Normal    Pulled                  pod/prometheus-kube-prometheus-stack-prometheus-0                Container image "quay.io/prometheus-operator/prometheus-config-reloader:v0.95.2" already present on machine
+monitoring    10m         Normal    Started                 pod/prometheus-kube-prometheus-stack-prometheus-0                Started container prometheus
+monitoring    10m         Normal    Created                 pod/prometheus-kube-prometheus-stack-prometheus-0                Created container: prometheus
+monitoring    10m         Normal    Pulled                  pod/prometheus-kube-prometheus-stack-prometheus-0                Container image "quay.io/prometheus/prometheus:v3.16.0-distroless" already present on machine
+monitoring    10m         Normal    Created                 pod/alertmanager-kube-prometheus-stack-alertmanager-0            Created container: alertmanager
+monitoring    10m         Normal    Started                 pod/alertmanager-kube-prometheus-stack-alertmanager-0            Started container alertmanager
+monitoring    10m         Normal    Pulled                  pod/alertmanager-kube-prometheus-stack-alertmanager-0            Container image "quay.io/prometheus/alertmanager:v0.35.0" already present on machine
+monitoring    10m         Normal    Created                 pod/prometheus-kube-prometheus-stack-prometheus-0                Created container: init-config-reloader
+monitoring    10m         Normal    Pulled                  pod/prometheus-kube-prometheus-stack-prometheus-0                Container image "quay.io/prometheus-operator/prometheus-config-reloader:v0.95.2" already present on machine
+monitoring    10m         Normal    Started                 pod/alertmanager-kube-prometheus-stack-alertmanager-0            Started container config-reloader
+monitoring    10m         Normal    Created                 pod/alertmanager-kube-prometheus-stack-alertmanager-0            Created container: config-reloader
+monitoring    10m         Normal    Pulled                  pod/alertmanager-kube-prometheus-stack-alertmanager-0            Container image "quay.io/prometheus-operator/prometheus-config-reloader:v0.95.2" already present on machine
+monitoring    10m         Normal    Pulled                  pod/alertmanager-kube-prometheus-stack-alertmanager-0            Container image "quay.io/prometheus-operator/prometheus-config-reloader:v0.95.2" already present on machine
+monitoring    10m         Normal    Started                 pod/alertmanager-kube-prometheus-stack-alertmanager-0            Started container init-config-reloader
+argocd        9m38s       Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (e0ec9c6694e8f5daf1deae3c30a02b98e32b63c1)
+demo          9m36s       Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-hfwqg
+demo          9m35s       Normal    Started                 pod/error-budget-gate-hfwqg                                      Started container gate
+demo          9m35s       Normal    Pulled                  pod/error-budget-gate-hfwqg                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          9m35s       Normal    Created                 pod/error-budget-gate-hfwqg                                      Created container: gate
+demo          9m33s       Normal    Completed               job/error-budget-gate                                            Job completed
+demo          9m27s       Normal    SuccessfulCreate        replicaset/checkout-api-cdcff468                                 Created pod: checkout-api-cdcff468-xslgz
+argocd        9m27s       Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+demo          9m27s       Normal    ScalingReplicaSet       deployment/checkout-api                                          Scaled up replica set checkout-api-cdcff468 from 0 to 1
+demo          9m27s       Normal    Started                 pod/checkout-api-cdcff468-xslgz                                  Started container checkout-api
+demo          9m27s       Normal    Created                 pod/checkout-api-cdcff468-xslgz                                  Created container: checkout-api
+demo          9m27s       Normal    Pulled                  pod/checkout-api-cdcff468-xslgz                                  Container image "slo-gate/checkout-api:1.0.0" already present on machine
+argocd        9m27s       Normal    OperationCompleted      application/checkout-api                                         Sync operation to e0ec9c6694e8f5daf1deae3c30a02b98e32b63c1 succeeded
+argocd        9m27s       Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+demo          9m25s       Warning   Unhealthy               pod/checkout-api-65868fcb45-2n942                                Readiness probe failed: Get "http://10.42.0.29:8080/healthz": read tcp 10.42.0.1:34042->10.42.0.29:8080: read: connection reset by peer
+argocd        9m25s       Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+demo          9m25s       Normal    SuccessfulDelete        replicaset/checkout-api-65868fcb45                               Deleted pod: checkout-api-65868fcb45-2n942
+demo          9m25s       Normal    Killing                 pod/checkout-api-65868fcb45-2n942                                Stopping container checkout-api
+argocd        7m35s       Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+argocd        7m28s       Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (605aab57967064f59ad46a970a8745b91014ee3f)
+demo          7m26s       Normal    Pulled                  pod/error-budget-gate-rmpjf                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          7m26s       Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-rmpjf
+demo          7m26s       Normal    Created                 pod/error-budget-gate-rmpjf                                      Created container: gate
+demo          7m26s       Normal    Started                 pod/error-budget-gate-rmpjf                                      Started container gate
+demo          7m23s       Normal    Completed               job/error-budget-gate                                            Job completed
+argocd        7m18s       Normal    OperationCompleted      application/checkout-api                                         Sync operation to 605aab57967064f59ad46a970a8745b91014ee3f succeeded
+argocd        7m18s       Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+argocd        7m18s       Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+demo          7m18s       Normal    SuccessfulCreate        replicaset/checkout-api-65868fcb45                               Created pod: checkout-api-65868fcb45-cj7j9
+demo          7m18s       Normal    ScalingReplicaSet       deployment/checkout-api                                          Scaled up replica set checkout-api-65868fcb45 from 0 to 1
+demo          7m18s       Normal    Pulled                  pod/checkout-api-65868fcb45-cj7j9                                Container image "slo-gate/checkout-api:1.1.0" already present on machine
+demo          7m17s       Normal    Started                 pod/checkout-api-65868fcb45-cj7j9                                Started container checkout-api
+demo          7m17s       Normal    Created                 pod/checkout-api-65868fcb45-cj7j9                                Created container: checkout-api
+demo          7m11s       Normal    Killing                 pod/checkout-api-cdcff468-xslgz                                  Stopping container checkout-api
+argocd        7m11s       Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy
+demo          7m11s       Normal    SuccessfulDelete        replicaset/checkout-api-cdcff468                                 Deleted pod: checkout-api-cdcff468-xslgz
+demo          7m11s       Normal    ScalingReplicaSet       deployment/checkout-api                                          Scaled down replica set checkout-api-cdcff468 from 1 to 0
+argocd        6m12s       Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: Synced -> OutOfSync
+argocd        6m5s        Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (176e041176d9ba983cf891ec8103dcc87ad3ff73)
+demo          6m3s        Normal    Pulled                  pod/error-budget-gate-lvb9n                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          6m3s        Normal    Created                 pod/error-budget-gate-lvb9n                                      Created container: gate
+demo          6m3s        Normal    Started                 pod/error-budget-gate-lvb9n                                      Started container gate
+demo          6m3s        Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-lvb9n
+demo          6m          Warning   BackoffLimitExceeded    job/error-budget-gate                                            Job has reached the specified backoff limit
+argocd        5m55s       Warning   OperationCompleted      application/checkout-api                                         Sync operation to 176e041176d9ba983cf891ec8103dcc87ad3ff73 failed: one or more synchronization tasks completed unsuccessfully
+argocd        27s         Normal    OperationStarted        application/checkout-api                                         admin initiated sync to main (3f9584dbfc7907a0479003f9caf5bb5db0170cee)
+demo          25s         Normal    SuccessfulCreate        job/error-budget-gate                                            Created pod: error-budget-gate-xgsws
+demo          25s         Normal    Created                 pod/error-budget-gate-xgsws                                      Created container: gate
+demo          25s         Normal    Started                 pod/error-budget-gate-xgsws                                      Started container gate
+demo          25s         Normal    Pulled                  pod/error-budget-gate-xgsws                                      Container image "slo-gate/error-budget-gate:1.0.0" already present on machine
+demo          22s         Normal    Completed               job/error-budget-gate                                            Job completed
+argocd        17s         Normal    OperationCompleted      application/checkout-api                                         Sync operation to 3f9584dbfc7907a0479003f9caf5bb5db0170cee succeeded
+argocd        17s         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Healthy -> Progressing (Caused by apps/Deployment:demo/checkout-api)
+demo          17s         Normal    ScalingReplicaSet       deployment/checkout-api                                          Scaled up replica set checkout-api-85476b5b79 from 0 to 1
+argocd        17s         Normal    ResourceUpdated         application/checkout-api                                         Updated sync status: OutOfSync -> Synced
+demo          17s         Normal    SuccessfulCreate        replicaset/checkout-api-85476b5b79                               Created pod: checkout-api-85476b5b79-cdfct
+demo          16s         Normal    Started                 pod/checkout-api-85476b5b79-cdfct                                Started container checkout-api
+demo          16s         Normal    Created                 pod/checkout-api-85476b5b79-cdfct                                Created container: checkout-api
+demo          16s         Normal    Pulled                  pod/checkout-api-85476b5b79-cdfct                                Container image "slo-gate/checkout-api:1.3.0" already present on machine
+demo          10s         Normal    ScalingReplicaSet       deployment/checkout-api                                          Scaled down replica set checkout-api-65868fcb45 from 1 to 0
+demo          10s         Normal    Killing                 pod/checkout-api-65868fcb45-cj7j9                                Stopping container checkout-api
+demo          10s         Normal    SuccessfulDelete        replicaset/checkout-api-65868fcb45                               Deleted pod: checkout-api-65868fcb45-cj7j9
+argocd        10s         Normal    ResourceUpdated         application/checkout-api                                         Updated health status: Progressing -> Healthy

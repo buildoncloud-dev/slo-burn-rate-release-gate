@@ -1,0 +1,2 @@
+NAME                STATUS     COMPLETIONS   DURATION   AGE   CONTAINERS   IMAGES                             SELECTOR
+error-budget-gate   Complete   1/1           3s         26s   gate         slo-gate/error-budget-gate:1.0.0   batch.kubernetes.io/controller-uid=32b27fa4-2d00-47ae-81e6-61da30d0dedd

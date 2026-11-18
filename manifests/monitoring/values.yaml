@@ -1,0 +1,102 @@
+# Pinned kube-prometheus-stack values for the local k3d POC.
+# Chart: prometheus-community/kube-prometheus-stack 93.4.0
+fullnameOverride: ""
+
+crds:
+  enabled: true
+
+# k3s does not expose these control-plane endpoints the way the chart expects.
+kubeEtcd:
+  enabled: false
+kubeControllerManager:
+  enabled: false
+kubeScheduler:
+  enabled: false
+kubeProxy:
+  enabled: false
+nodeExporter:
+  enabled: false
+prometheus-node-exporter:
+  enabled: false
+
+prometheusOperator:
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      memory: 512Mi
+
+prometheus:
+  service:
+    type: NodePort
+    nodePort: 30090
+  prometheusSpec:
+    retention: 6h
+    scrapeInterval: 15s
+    evaluationInterval: 15s
+    # Pick up every ServiceMonitor/PrometheusRule, not only ones carrying this
+    # release label, so Sloth-generated rules and our ServiceMonitor are used.
+    ruleSelectorNilUsesHelmValues: false
+    serviceMonitorSelectorNilUsesHelmValues: false
+    podMonitorSelectorNilUsesHelmValues: false
+    resources:
+      requests:
+        cpu: 200m
+        memory: 768Mi
+      limits:
+        memory: 2Gi
+
+alertmanager:
+  service:
+    type: NodePort
+    nodePort: 30093
+  config:
+    global:
+      resolve_timeout: 5m
+    route:
+      receiver: slo-webhook
+      group_by: [alertname, sloth_service, sloth_slo, severity]
+      group_wait: 10s
+      group_interval: 30s
+      repeat_interval: 1h
+      routes:
+        - matchers:
+            - severity="critical"
+          receiver: slo-webhook
+          continue: true
+    receivers:
+      - name: slo-webhook
+        webhook_configs:
+          - url: http://alert-receiver.demo.svc.cluster.local:8081/alerts
+            send_resolved: true
+            max_alerts: 0
+  alertmanagerSpec:
+    resources:
+      requests:
+        cpu: 50m
+        memory: 64Mi
+      limits:
+        memory: 128Mi
+
+grafana:
+  enabled: true
+  service:
+    type: NodePort
+    nodePort: 30300
+  # The chart already provisions a Prometheus datasource with uid "prometheus"
+  # (see the kube-prometheus-stack-grafana-datasource ConfigMap), which is what
+  # the provisioned dashboard references. Do not add another one: Grafana refuses
+  # to start when a second datasource reuses the uid or the default flag.
+  resources:
+    requests:
+      cpu: 50m
+      memory: 192Mi
+    limits:
+      memory: 768Mi
+  sidecar:
+    dashboards:
+      enabled: true
+      label: grafana_dashboard
+      labelValue: "1"
+      searchNamespace: ALL

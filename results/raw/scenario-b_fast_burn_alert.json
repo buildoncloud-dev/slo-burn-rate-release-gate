@@ -1,0 +1,22 @@
+{
+  "scenario": "b_fast_burn_alert",
+  "expected": "a 5xx injection burns the budget and pages",
+  "expected_result": "fast-burn alert fires and reaches the webhook receiver",
+  "actual": "prometheus fired=True after 40s; alertmanager->receiver delivered=True after 0s; 5m error ratio=0.27753365346430164; observed error ratio=0.3539360616724052; budget remaining ratio=nan",
+  "status": "PASS",
+  "started_at": "2026-11-18T10:58:50Z",
+  "finished_at": "2026-11-18T10:59:30Z",
+  "duration_s": 40.05,
+  "timings": {
+    "trigger -> Prometheus alert firing": "40s",
+    "trigger -> webhook delivery": "40s"
+  },
+  "details": {
+    "trigger_at": "2026-11-18T10:58:50Z",
+    "detected_at": "2026-11-18T10:59:30Z",
+    "pre_existing_alert_wait_s": 0.0,
+    "burn_rate_5m": 0.27753365346430164,
+    "error_ratio_5m": 0.3539360616724052,
+    "budget_remaining_ratio": null
+  }
+}

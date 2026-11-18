@@ -1,0 +1,56 @@
+# Sloth SLO definitions (Sloth v0.16.0, spec prometheus/v1).
+# `sloth generate` turns this into the multi-window burn-rate PrometheusRule in
+# manifests/slo/prometheusrule.yaml.
+version: "prometheus/v1"
+service: "checkout-api"
+labels:
+  team: "sre"
+  namespace: "demo"
+slos:
+  - name: "availability"
+    objective: 99.9
+    description: "99.9% of /work requests must succeed (non-5xx) over 30 days."
+    sli:
+      events:
+        error_query: |
+          sum(rate(http_requests_total{job="checkout-api",namespace="demo",path="/work",code=~"5.."}[{{.window}}]))
+        total_query: |
+          sum(rate(http_requests_total{job="checkout-api",namespace="demo",path="/work"}[{{.window}}]))
+    alerting:
+      name: CheckoutApiAvailability
+      labels:
+        category: "availability"
+      annotations:
+        runbook_url: "docs/RUNBOOK.md#availability-fast-burn"
+        description: "Error budget is burning faster than the 30-day objective allows."
+      page_alert:
+        labels:
+          severity: "critical"
+      ticket_alert:
+        labels:
+          severity: "warning"
+
+  - name: "latency"
+    objective: 99
+    description: "99% of /work requests must complete in under 300ms over 30 days."
+    sli:
+      events:
+        error_query: |
+          sum(rate(http_request_duration_seconds_count{job="checkout-api",namespace="demo",path="/work"}[{{.window}}]))
+          -
+          sum(rate(http_request_duration_seconds_bucket{job="checkout-api",namespace="demo",path="/work",le="0.3"}[{{.window}}]))
+        total_query: |
+          sum(rate(http_request_duration_seconds_count{job="checkout-api",namespace="demo",path="/work"}[{{.window}}]))
+    alerting:
+      name: CheckoutApiLatency
+      labels:
+        category: "latency"
+      annotations:
+        runbook_url: "docs/RUNBOOK.md#latency-burn"
+        description: "Too many requests are slower than the 300ms latency threshold."
+      page_alert:
+        labels:
+          severity: "critical"
+      ticket_alert:
+        labels:
+          severity: "warning"

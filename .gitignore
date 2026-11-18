@@ -1,0 +1,29 @@
+# Local runtime state and secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Evidence output is committed on purpose: reviewers should be able to inspect the
+# captured run without replaying the demo. Only bulky/transient artefacts are ignored.
+results/terminal/*.cast
+results/**/*.tmp
+
+# Kubernetes / Helm scratch
+.kube/
+*.tgz
+charts/
+tmp/
+.build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

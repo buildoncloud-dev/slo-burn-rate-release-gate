@@ -1,0 +1,50 @@
+# Pinned Gitea values (chart 12.7.0, app 1.27.0).
+# Single-replica SQLite deployment: this is a throwaway local git server that
+# ArgoCD pulls the demo Application from.
+gitea:
+  admin:
+    username: sre
+  config:
+    database:
+      DB_TYPE: sqlite3
+    server:
+      DOMAIN: localhost:13300
+      ROOT_URL: http://localhost:13300/
+      DISABLE_SSH: true
+      SSH_PORT: 22
+    security:
+      INSTALL_LOCK: true
+    service:
+      DISABLE_REGISTRATION: true
+    repository:
+      DEFAULT_BRANCH: main
+      ROOT: /data/git/repositories
+  resources:
+    requests:
+      cpu: 50m
+      memory: 128Mi
+    limits:
+      memory: 512Mi
+
+service:
+  http:
+    type: NodePort
+    nodePort: 30330
+  ssh:
+    type: ClusterIP
+
+persistence:
+  enabled: true
+  size: 1Gi
+
+postgresql:
+  enabled: false
+postgresql-ha:
+  enabled: false
+redis-cluster:
+  enabled: false
+redis:
+  enabled: false
+
+memcached:
+  enabled: false

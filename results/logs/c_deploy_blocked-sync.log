@@ -1,0 +1,37 @@
+TIMESTAMP                  GROUP                        KIND       NAMESPACE                  NAME    STATUS    HEALTH        HOOK  MESSAGE
+2026-11-18T16:29:44+05:30                            Service            demo          checkout-api    Synced   Healthy              
+2026-11-18T16:29:44+05:30   apps                  Deployment            demo          checkout-api  OutOfSync  Healthy              
+2026-11-18T16:29:44+05:30  batch                         Job            demo     error-budget-gate             Healthy              
+2026-11-18T16:29:44+05:30  monitoring.coreos.com  ServiceMonitor        demo          checkout-api    Synced                        
+2026-11-18T16:29:46+05:30  batch         Job        demo     error-budget-gate            Progressing              
+2026-11-18T16:29:48+05:30  batch         Job        demo     error-budget-gate   Running   Synced     PreSync  job.batch/error-budget-gate created
+2026-11-18T16:29:54+05:30  batch         Job        demo     error-budget-gate    Failed   Synced     PreSync  Job has reached the specified backoff limit
+
+Name:               argocd/checkout-api
+Project:            default
+Server:             https://kubernetes.default.svc
+Namespace:          demo
+URL:                https://argocd.example.com/applications/checkout-api
+Source:
+- Repo:             http://gitea-http.gitea.svc.cluster.local:3000/sre/slo-demo.git
+  Target:           main
+  Path:             deploy
+SyncWindow:         Sync Allowed
+Sync Policy:        Manual
+Sync Status:        OutOfSync from main (176e041)
+Health Status:      Healthy
+
+Operation:          Sync
+Sync Revision:      176e041176d9ba983cf891ec8103dcc87ad3ff73
+Phase:              Failed
+Start:              2026-11-18 16:29:44 +0530 IST
+Finished:           2026-11-18 16:29:54 +0530 IST
+Duration:           10s
+Message:            one or more synchronization tasks completed unsuccessfully
+
+GROUP                  KIND            NAMESPACE  NAME               STATUS     HEALTH   HOOK     MESSAGE
+batch                  Job             demo       error-budget-gate  Failed     Synced   PreSync  Job has reached the specified backoff limit
+                       Service         demo       checkout-api       Synced     Healthy           
+apps                   Deployment      demo       checkout-api       OutOfSync  Healthy           
+monitoring.coreos.com  ServiceMonitor  demo       checkout-api       Synced                       
+{"level":"fatal","msg":"Operation has completed with phase: Failed","time":"2026-11-18T16:29:54+05:30"}

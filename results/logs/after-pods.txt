@@ -1,0 +1,21 @@
+NAMESPACE     NAME                                                        READY   STATUS      RESTARTS   AGE   IP           NODE                    NOMINATED NODE   READINESS GATES
+argocd        argocd-application-controller-0                             1/1     Running     0          54m   10.42.1.19   k3d-slo-gate-server-0   <none>           <none>
+argocd        argocd-applicationset-controller-64cc8fd4fd-nm98k           1/1     Running     0          54m   10.42.1.17   k3d-slo-gate-server-0   <none>           <none>
+argocd        argocd-redis-54f49595c8-j56cq                               1/1     Running     0          54m   10.42.1.18   k3d-slo-gate-server-0   <none>           <none>
+argocd        argocd-repo-server-6b99674b59-mnkz7                         1/1     Running     0          54m   10.42.0.14   k3d-slo-gate-agent-0    <none>           <none>
+argocd        argocd-server-8bd87cb9d-9sd4m                               1/1     Running     0          54m   10.42.1.16   k3d-slo-gate-server-0   <none>           <none>
+demo          alert-receiver-7f8f59564d-lj57d                             1/1     Running     0          50m   10.42.0.19   k3d-slo-gate-agent-0    <none>           <none>
+demo          checkout-api-85476b5b79-cdfct                               1/1     Running     0          17s   10.42.1.39   k3d-slo-gate-server-0   <none>           <none>
+demo          error-budget-gate-xgsws                                     0/1     Completed   0          25s   10.42.0.34   k3d-slo-gate-agent-0    <none>           <none>
+gitea         gitea-66cdf94fc7-lfxxx                                      1/1     Running     0          51m   10.42.0.17   k3d-slo-gate-agent-0    <none>           <none>
+gitea         gitea-valkey-cluster-0                                      1/1     Running     0          51m   10.42.1.23   k3d-slo-gate-server-0   <none>           <none>
+gitea         gitea-valkey-cluster-1                                      1/1     Running     0          51m   10.42.1.24   k3d-slo-gate-server-0   <none>           <none>
+gitea         gitea-valkey-cluster-2                                      1/1     Running     0          51m   10.42.0.18   k3d-slo-gate-agent-0    <none>           <none>
+kube-system   coredns-64fd4b4794-wd72z                                    1/1     Running     0          85m   10.42.0.2    k3d-slo-gate-agent-0    <none>           <none>
+kube-system   local-path-provisioner-774c6665dc-bw2b2                     1/1     Running     0          85m   10.42.0.3    k3d-slo-gate-agent-0    <none>           <none>
+kube-system   metrics-server-7bfffcd44-wx6x8                              1/1     Running     0          85m   10.42.1.2    k3d-slo-gate-server-0   <none>           <none>
+monitoring    alertmanager-kube-prometheus-stack-alertmanager-0           2/2     Running     0          10m   10.42.0.31   k3d-slo-gate-agent-0    <none>           <none>
+monitoring    kube-prometheus-stack-grafana-6f95b58bf9-6fwgx              3/3     Running     0          56m   10.42.1.13   k3d-slo-gate-server-0   <none>           <none>
+monitoring    kube-prometheus-stack-kube-state-metrics-65cf47f65c-qxr6r   1/1     Running     0          64m   10.42.0.10   k3d-slo-gate-agent-0    <none>           <none>
+monitoring    kube-prometheus-stack-operator-567f44c885-vxgqd             1/1     Running     0          64m   10.42.1.10   k3d-slo-gate-server-0   <none>           <none>
+monitoring    prometheus-kube-prometheus-stack-prometheus-0               2/2     Running     0          10m   10.42.0.30   k3d-slo-gate-agent-0    <none>           <none>

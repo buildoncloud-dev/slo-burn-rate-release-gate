@@ -1,0 +1,43 @@
+# Pinned ArgoCD values (chart argo-cd 10.18.0, app v3.6.1).
+configs:
+  params:
+    # Plain HTTP on the NodePort keeps CLI and curl usage simple for a local POC.
+    server.insecure: true
+
+dex:
+  enabled: false
+notifications:
+  enabled: false
+applicationSet:
+  enabled: false
+
+server:
+  service:
+    type: NodePort
+    # Explicit ports: the chart exposes both http and https, and leaving the
+    # http nodePort unset makes Kubernetes auto-assign one that can collide
+    # with the demo app's 30080.
+    nodePortHttp: 30082
+    nodePortHttps: 30443
+  resources:
+    requests:
+      cpu: 50m
+      memory: 128Mi
+    limits:
+      memory: 384Mi
+
+controller:
+  resources:
+    requests:
+      cpu: 100m
+      memory: 192Mi
+    limits:
+      memory: 512Mi
+
+repoServer:
+  resources:
+    requests:
+      cpu: 50m
+      memory: 128Mi
+    limits:
+      memory: 384Mi
