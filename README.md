@@ -204,8 +204,8 @@ The gate is just a PromQL client plus a policy, so it does not change across clo
   drain instead of sleeping for a fixed time.
 - The latency SLO is generated and scraping-verified, but the demo scenarios only
   exercise availability. See `docs/RUNBOOK.md` for the latency check.
-- `make clean` deletes the cluster; clearing `results/` is a documented manual step
-  because the local safety policy blocks scripts that perform recursive deletion.
+- `make clean` deletes the cluster and imported images, keeping `results/`;
+  `make clean-all` also clears the evidence. Both support `scripts/clean.sh --dry-run`.
 - `make test` reuses the scenario engine with assertions; the recorded run above was
   produced by `make demo`, which applies the same assertions and exits non-zero on a
   deviation. The unit suite (19 tests) was run separately and passes.

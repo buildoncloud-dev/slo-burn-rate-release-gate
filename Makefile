@@ -75,10 +75,8 @@ status: ## Show cluster, ArgoCD and SLO status
 logs: ## Tail the checkout-api logs
 	@kubectl -n demo logs -l app.kubernetes.io/name=checkout-api --all-containers=true --tail=100 -f
 
-clean: ## Delete the cluster (keeps results/)
-	@k3d cluster delete $(CLUSTER_NAME) 2>/dev/null || echo "cluster $(CLUSTER_NAME) already gone"
+clean: ## Delete the cluster and images (keeps results/)
+	@bash scripts/clean.sh
 
-clean-all: clean ## Delete the cluster and explain how to clear results/
-	@echo "Cluster removed. Evidence is preserved in results/ on purpose:"
-	@echo "this host's safety policy blocks automated recursive deletion, so clear it manually:"
-	@echo "  delete the results/ subdirectories (logs, metrics, charts, raw, dashboards, diagrams)"
+clean-all: ## Delete the cluster, images and captured evidence
+	@bash scripts/clean.sh --results
