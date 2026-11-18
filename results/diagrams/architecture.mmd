@@ -1,0 +1,30 @@
+flowchart LR
+  subgraph dev[Developer]
+    git[Git push to Gitea]
+  end
+
+  subgraph cluster[k3d cluster]
+    gitea[(Gitea)]
+    argo[ArgoCD]
+    gate[[PreSync Job<br/>error-budget gate]]
+    app[checkout-api]
+    load[hey load generator]
+    prom[(Prometheus)]
+    am[Alertmanager]
+    graf[Grafana]
+    hook[Webhook receiver]
+    slo[[Sloth-generated<br/>PrometheusRule]]
+  end
+
+  git --> gitea
+  gitea --> argo
+  argo -->|PreSync| gate
+  gate -->|PromQL: increase 5xx / increase all| prom
+  gate -->|block when budget < 25%| argo
+  argo -->|sync| app
+  load --> app
+  prom -->|scrape /metrics| app
+  slo --> prom
+  prom -->|burn-rate alerts| am
+  am -->|webhook| hook
+  prom --> graf

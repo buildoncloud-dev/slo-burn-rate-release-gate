@@ -47,15 +47,19 @@ if [[ "${mem_gb}" -lt 8 ]]; then
 fi
 
 echo "== ports =="
-for port in "${APP_HOST_PORT}" "${PROMETHEUS_HOST_PORT}" "${ALERTMANAGER_HOST_PORT}" \
-            "${GRAFANA_HOST_PORT}" "${RECEIVER_HOST_PORT}" "${ARGOCD_HOST_PORT}" "${GITEA_HOST_PORT}"; do
-  if ss -ltn 2>/dev/null | awk '{print $4}' | grep -q ":${port}$"; then
-    printf '  BUSY %s\n' "${port}"
-    failures=$((failures + 1))
-  else
-    printf '  free %s\n' "${port}"
-  fi
-done
+if cluster_exists; then
+  printf '  -- cluster %s is running and owns these ports; skipping the port check\n' "${CLUSTER_NAME}"
+else
+  for port in "${APP_HOST_PORT}" "${PROMETHEUS_HOST_PORT}" "${ALERTMANAGER_HOST_PORT}" \
+              "${GRAFANA_HOST_PORT}" "${RECEIVER_HOST_PORT}" "${ARGOCD_HOST_PORT}" "${GITEA_HOST_PORT}"; do
+    if ss -ltn 2>/dev/null | awk '{print $4}' | grep -q ":${port}$"; then
+      printf '  BUSY %s\n' "${port}"
+      failures=$((failures + 1))
+    else
+      printf '  free %s\n' "${port}"
+    fi
+  done
+fi
 
 echo "== cluster =="
 if cluster_exists; then
